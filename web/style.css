@@ -1,0 +1,41 @@
+body {
+    background-color: rgb(173, 255, 198);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    align-content: center;
+}
+
+.main{
+    background-color: rgb(108, 158, 61);
+    text-align: center;
+}
+
+
+.features {
+    border: 5px black;
+}
+
+.card {
+    padding: 10px;
+    margin: 10px;
+    background-color: rgb(80, 207, 118);
+    border-style: solid;
+    text-align: center;
+    grid-template-columns: auto;
+}
+
+button{
+    background-color: rgb(108, 158, 61);
+    border-color: black;
+    padding: 25px;
+}
+
+footer{
+    text-align: center;
+    align-items: center;
+}
+
+@media (max-width: 600px) {
+    .card{
+        grid-template-columns: min-content;
+    }
+}
